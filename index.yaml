@@ -1,0 +1,86 @@
+apiVersion: v1
+entries:
+  cloudnative-pg:
+  - apiVersion: v2
+    appVersion: 1.27.1
+    created: "2025-11-09T00:20:07.557901652Z"
+    dependencies:
+    - alias: monitoring
+      condition: monitoring.grafanaDashboard.create
+      name: cluster
+      repository: https://cloudnative-pg.github.io/grafana-dashboards
+      version: "0.0"
+    description: CloudNativePG Operator Helm Chart
+    digest: 28728675760e70af70117c539b811de22ddcb1eb9ea83e0192c269bd7008f568
+    home: https://cloudnative-pg.io
+    icon: https://raw.githubusercontent.com/cloudnative-pg/artwork/main/cloudnativepg-logo.svg
+    keywords:
+    - operator
+    - controller
+    - postgresql
+    - postgres
+    - database
+    maintainers:
+    - email: p.scorsolini@gmail.com
+      name: phisco
+    name: cloudnative-pg
+    sources:
+    - https://github.com/cloudnative-pg/charts
+    type: application
+    urls:
+    - https://nicojeske.github.io/charts-cluster-fix/cloudnative-pg-0.26.1.tgz
+    version: 0.26.1
+  cluster:
+  - apiVersion: v2
+    created: "2025-11-09T00:20:07.560266367Z"
+    description: Deploys and manages a CloudNativePG cluster and its associated resources.
+    digest: 9b704ef570cbc22e821c5f23b8a33b8e524e713d2bb526e782a3df57f2b7c7e9
+    home: https://cloudnative-pg.io
+    icon: https://raw.githubusercontent.com/cloudnative-pg/artwork/main/cloudnativepg-logo.svg
+    keywords:
+    - postgresql
+    - postgres
+    - database
+    maintainers:
+    - email: itay+cloudnativepg-charts+github.com@grudev.com
+      name: itay-grudev
+    name: cluster
+    sources:
+    - https://github.com/cloudnative-pg/charts
+    type: application
+    urls:
+    - https://nicojeske.github.io/charts-cluster-fix/cluster-0.3.1.tgz
+    version: 0.3.1
+  plugin-barman-cloud:
+  - apiVersion: v2
+    appVersion: v0.7.0
+    created: "2025-11-09T00:20:07.561163263Z"
+    description: Helm Chart for CloudNativePG's CNPG-I backup plugin using Barman
+      Cloud
+    digest: 43c48243b820ed6f5e6d0180eaccfb4022071191d9bbe37f6a1901efbf17b8cd
+    home: https://cloudnative-pg.io
+    icon: https://raw.githubusercontent.com/cloudnative-pg/artwork/main/cloudnativepg-logo.svg
+    keywords:
+    - barman
+    - cloud
+    - backup
+    - postgresql
+    - postgres
+    - database
+    - cloudnativepg
+    - cloudnative-pg
+    maintainers:
+    - email: itay@verito.digital
+      name: itay-grudev
+    - email: thibaud.vaisseau@gmail.com
+      name: quantumenigmaa
+    - email: quentin.bisson@gmail.com
+      name: quentinbisson
+    name: plugin-barman-cloud
+    sources:
+    - https://github.com/cloudnative-pg/plugin-barman-cloud
+    type: application
+    urls:
+    - https://nicojeske.github.io/charts-cluster-fix/plugin-barman-cloud-0.2.0.tgz
+    version: 0.2.0
+generated: "2025-11-09T00:20:07.551555559Z"
